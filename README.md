@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2149-rearrange-array-elements-by-sign](https://github.com/aravind007e/Daily_activities/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2537-count-the-number-of-good-subarrays](https://github.com/aravind007e/Daily_activities/tree/master/2537-count-the-number-of-good-subarrays) |
 | [2662-minimum-cost-of-a-path-with-special-roads](https://github.com/aravind007e/Daily_activities/tree/master/2662-minimum-cost-of-a-path-with-special-roads) |
+| [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/aravind007e/Daily_activities/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
 | [2958-length-of-longest-subarray-with-at-most-k-frequency](https://github.com/aravind007e/Daily_activities/tree/master/2958-length-of-longest-subarray-with-at-most-k-frequency) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/aravind007e/Daily_activities/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/aravind007e/Daily_activities/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/aravind007e/Daily_activities/tree/master/1004-max-consecutive-ones-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/aravind007e/Daily_activities/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/aravind007e/Daily_activities/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
+| [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/aravind007e/Daily_activities/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
 | [3477-fruits-into-baskets-ii](https://github.com/aravind007e/Daily_activities/tree/master/3477-fruits-into-baskets-ii) |
 ## Linked List
 |  |
@@ -474,6 +476,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/aravind007e/Daily_activities/tree/master/0218-the-skyline-problem) |
 | [0456-132-pattern](https://github.com/aravind007e/Daily_activities/tree/master/0456-132-pattern) |
+| [2817-minimum-absolute-difference-between-elements-with-constraint](https://github.com/aravind007e/Daily_activities/tree/master/2817-minimum-absolute-difference-between-elements-with-constraint) |
 | [3477-fruits-into-baskets-ii](https://github.com/aravind007e/Daily_activities/tree/master/3477-fruits-into-baskets-ii) |
 ## Tree
 |  |
