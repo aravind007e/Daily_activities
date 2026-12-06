@@ -634,6 +634,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0176-second-highest-salary](https://github.com/aravind007e/Daily_activities/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/aravind007e/Daily_activities/tree/master/0177-nth-highest-salary) |
 | [0182-duplicate-emails](https://github.com/aravind007e/Daily_activities/tree/master/0182-duplicate-emails) |
+| [0196-delete-duplicate-emails](https://github.com/aravind007e/Daily_activities/tree/master/0196-delete-duplicate-emails) |
 | [0511-game-play-analysis-i](https://github.com/aravind007e/Daily_activities/tree/master/0511-game-play-analysis-i) |
 | [0608-tree-node](https://github.com/aravind007e/Daily_activities/tree/master/0608-tree-node) |
 ## Queue
